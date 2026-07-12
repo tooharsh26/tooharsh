@@ -5,7 +5,7 @@
 
 - 📫 How to reach me **parth847ru@gmail.com**
 
-- ⚡ Fun fact **If I loose then i'll keep trying and if after keep trying i am losing then leave that work.**
+- ⚡ spirit quote  **Fall seven times, stand up eight; but know when a path is no longer meant for you.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
