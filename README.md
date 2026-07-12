@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Harsh sharma</h1>
 <h3 align="center">A fresher who is pursuing b.tech(2026-2030)</h3>
 
-- 🌱 I’m currently learning **cse**
+- 🌱 I’m currently learning **cse(aiml)**
 
 - 📫 How to reach me **parth847ru@gmail.com**
 
